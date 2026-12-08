@@ -1,0 +1,14 @@
+{
+  "name": "limites-usage",
+  "version": "0.1.0",
+  "description": "Affiche au-dessus de la saisie l'utilisation des limites 5 h et semaine, avec l'heure de remise à zéro",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "fuseau": {
+      "type": "string",
+      "title": "Fuseau horaire",
+      "description": "Fuseau IANA des heures de remise à zéro (ex. Europe/Paris)",
+      "default": "Europe/Paris"
+    }
+  }
+}

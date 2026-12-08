@@ -1,0 +1,5 @@
+{
+  "name": "limites-usage",
+  "owner": { "name": "bixentecapelli-cell" },
+  "plugins": [{ "name": "limites-usage", "source": "./" }]
+}
